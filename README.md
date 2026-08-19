@@ -1,2 +1,3 @@
 # AdPorts-MDM
-Semarchy SaaS Repo
+
+Semarchy SaaS repository for AdPorts MDM configuration and assets.
